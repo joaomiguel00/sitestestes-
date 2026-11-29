@@ -25,13 +25,13 @@ export function montar(ctx, params) {
   if (params.hora === 'noite') { lu = lua({ raio: 1.6 }); lu.position.set(-16, 18, -22); scene.add(lu); }
   const nu = params.hora === 'dia' ? nuvens({ n: 4 }) : null; if (nu) scene.add(nu);
 
-  cam.alvo = [-0.4, 2.2, 0]; cam.altura = 24;
+  cam.alvo = [2.6, 2.0, -2.6]; cam.altura = 28;
   return {
     atualizar(t, p) {
       const nivel = lerp(n0, n1, suave(p));
       oceano.atualizar(t, nivel, 0.06, 1.6);
       cam.yaw = Math.PI / 4 + (p - 0.5) * 0.12;
-      cam.altura = lerp(26, 23, suave(p));
+      cam.altura = lerp(29, 26.5, suave(p));
       if (bus) bus.position.y = 0.58 + Math.sin(t * 1.4) * 0.01;
       if (amb.estrelas) amb.estrelas.rotation.y = t * 0.01;
     }

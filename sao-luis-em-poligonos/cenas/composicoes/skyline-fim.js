@@ -18,7 +18,7 @@ export function montar(ctx) {
   const bo = barco({ cor: PALETA.rosa, escala: 1.2 }); scene.add(bo);
   const lu = lua({ raio: 2.1 }); scene.add(lu);
   const c1 = new THREE.Color(), c2 = new THREE.Color();
-  cam.alvo = [-0.8, 3.2, -1]; cam.altura = 25;
+  cam.alvo = [2.4, 3.0, -2.4]; cam.altura = 28;
   return {
     atualizar(t, p) {
       const k = suave(p / 0.7);
@@ -32,9 +32,9 @@ export function montar(ctx) {
       est.material.opacity = lerp(a.estrelas, b.estrelas, k);
       oceano.atualizar(t, 0.3, 0.07, 1.4);
       bo.position.set(lerp(-6, 6, p) , 0.4 + Math.sin(t * 1.7) * 0.05, 5.5); bo.rotation.y = 0;
-      lu.position.set(lerp(-9, -3, suave(p)), lerp(6, 15, suave(p)), -14);
+      lu.position.set(lerp(-15, -9, suave(p)), lerp(4, 12, suave(p)), -14);
       cam.yaw = Math.PI / 4 - 0.08 + p * 0.1;
-      cam.altura = lerp(25, 22, suave(p));
+      cam.altura = lerp(29, 26, suave(p));
     }
   };
 }

@@ -22,7 +22,7 @@ export function montar(ctx, params) {
   const barcos = posicoes.map((p, i) => { const b = barco({ cor: cores[i], escala: 1.15 }); b.position.set(p[0], 0, p[1]); b.rotation.y = p[2]; scene.add(b); return b; });
   
 
-  cam.alvo = [3.2, 3.4, -1]; cam.altura = 29;
+  cam.alvo = [4.2, 5.4, -2.8]; cam.altura = 33;
   return {
     atualizar(t, p) {
       const ciclo = (1 - Math.cos(p * Math.PI * 2 * 1.5)) / 2;      // baixa → alta → baixa → meia
