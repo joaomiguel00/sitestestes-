@@ -1,0 +1,72 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Player</title>
+<style>
+  html, body { margin: 0; background: #0A0A1F; overflow: hidden; }
+  #c { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; }
+  #fade { position: absolute; inset: 0; background: #0A0A1F; opacity: 0; pointer-events: none; }
+  #selo { position: absolute; top: 250px; left: 0; right: 0; text-align: center; font: 800 30px/1 Inter, sans-serif; letter-spacing: .14em; color: #F4F1E8; opacity: .92; }
+  #selo span { display: inline-block; padding: 14px 26px; border-radius: 999px; background: rgba(10,10,31,.55); border: 2px solid rgba(244,241,232,.35); }
+  #leg { position: absolute; left: 60px; right: 60px; bottom: 470px; text-align: center; font: 900 128px/1.05 Inter, sans-serif; color: #fff; text-transform: uppercase;
+         -webkit-text-stroke: 14px #0A0A1F; paint-order: stroke fill; text-shadow: 0 10px 0 rgba(10,10,31,.9); letter-spacing: -.01em; }
+  #leg.dest { color: #F2C14E; }
+  #cta { position: absolute; left: 90px; right: 90px; bottom: 700px; opacity: 0; transform: rotate(-4deg); text-align: center; }
+  #cta div { display: inline-block; background: #0A0A1F; border: 4px solid #F2C14E; border-radius: 28px; padding: 30px 44px; font: 900 74px/1.05 Inter, sans-serif; color: #F4F1E8; box-shadow: 0 18px 0 rgba(0,0,0,.35); }
+  #cta small { display: block; margin-top: 12px; font: 700 40px/1.2 Inter, sans-serif; color: #F2C14E; letter-spacing: .04em; }
+</style>
+<canvas id="c" width="1080" height="1920"></canvas>
+<div id="selo"><span>SÃO LUÍS EM POLÍGONOS</span></div>
+<div id="leg"></div>
+<div id="cta"><div>MARÉ DA ILHA<small>link na bio</small></div></div>
+<div id="fade"></div>
+<script type="module">
+import { THREE, novaCena } from './lib/core.js';
+
+const q = new URLSearchParams(location.search);
+const slug = q.get('video') || 'mare-gigante';
+const W = 1080, H = 1920;
+if (q.get('limpo')) document.querySelectorAll('#selo, #leg, #cta, #fade').forEach(e => e.style.display = 'none');   // ilustração sem interface (capas)
+const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('c'), antialias: true });
+renderer.setPixelRatio(1); renderer.setSize(W, H, false);
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+
+const $leg = document.getElementById('leg'), $fade = document.getElementById('fade'), $cta = document.getElementById('cta');
+const hud = {
+  legenda(txt, dest) { if ($leg.textContent !== txt) $leg.textContent = txt; $leg.classList.toggle('dest', !!dest); },
+  fade(v) { $fade.style.opacity = v; },
+  cta(v) { $cta.style.opacity = v; $cta.style.transform = `rotate(-4deg) translateY(${(1 - v) * 40}px)`; }
+};
+
+const video = await (await fetch(`../videos/${slug}/video.json`)).json();
+const tempos = await (await fetch(`../videos/${slug}/tempos.json`)).json();
+let atual = null, ctx = null;
+
+window.carregar = async (i) => {
+  const c = tempos.cenas[i], def = video.cenas[i];
+  ctx = novaCena(renderer, W, H);
+  const mod = await import(`./composicoes/${def.composicao}.js`);
+  atual = { i, c, def, anim: mod.montar(ctx, def.params || {}) };
+  ctx.camera_aplicar();
+  return { duracao: c.duracao, quadros: c.quadros };
+};
+
+// t = segundos locais da cena
+window.quadro = (t) => {
+  const { c, def, anim } = atual;
+  const p = Math.min(1, t / c.duracao);
+  anim.atualizar(t, p);
+  ctx.camera_aplicar();
+  // legenda palavra a palavra (tempo global = inicio da cena + t)
+  const tg = c.inicio + t;
+  let w = '', dest = false;
+  for (const pal of tempos.palavras) if (tg >= pal.t && tg < pal.t + pal.d + 0.02) { w = pal.w; dest = pal.dest; }
+  hud.legenda(w, dest);
+  // transições dentro do arquivo da cena: mergulho no escuro
+  const fi = def.fadeIn === false ? 0 : Math.max(0, 1 - t / 0.25);
+  const fo = def.fadeOut === false ? 0 : Math.max(0, 1 - (c.duracao - t) / 0.25);
+  hud.fade(Math.max(fi, fo));
+  hud.cta(def.params && def.params.cta ? Math.min(1, Math.max(0, (t - c.duracao * 0.2) / 0.5)) : 0);
+  renderer.render(ctx.scene, ctx.camera);
+};
+window.__pronto = true;
+</script>

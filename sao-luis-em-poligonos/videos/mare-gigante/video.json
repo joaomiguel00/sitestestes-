@@ -1,0 +1,109 @@
+{
+  "slug": "mare-gigante",
+  "titulo": "Por que a maré de São Luís é gigante?",
+  "linha": "natureza e maré",
+  "cenas": [
+    {
+      "id": "gancho",
+      "composicao": "rua-centro",
+      "fadeIn": false,
+      "params": {
+        "hora": "entardecer",
+        "nivel": [
+          0.25,
+          1.1
+        ],
+        "onibus": false
+      },
+      "texto": "Por que a *maré* de São Luís é *gigante*?",
+      "duracaoMinima": 3,
+      "fontes": []
+    },
+    {
+      "id": "variacao",
+      "composicao": "porto-regua",
+      "params": {
+        "hora": "dia"
+      },
+      "texto": "Aqui o mar sobe e desce até 8 metros. É a maior variação de maré do Brasil.",
+      "fontes": [
+        "viagens"
+      ]
+    },
+    {
+      "id": "alinhamento",
+      "composicao": "espaco-alinhamento",
+      "params": {},
+      "texto": "Tudo começa no céu: quando *Sol, Terra e Lua* se alinham, a maré sobe mais.",
+      "fontes": [
+        "imparcial2024",
+        "essemundo"
+      ]
+    },
+    {
+      "id": "golfao",
+      "composicao": "golfao",
+      "params": {},
+      "texto": "Perto do *equinócio* vêm as marés mais altas do ano. E o formato do *Golfão Maranhense* represa a água.",
+      "fontes": [
+        "essemundo",
+        "imparcial2024"
+      ]
+    },
+    {
+      "id": "alagamento",
+      "composicao": "rua-centro",
+      "params": {
+        "hora": "noite",
+        "nivel": [
+          0.2,
+          1.25
+        ],
+        "onibus": true
+      },
+      "texto": "Em 2024, a maré de 6,6 metros causou alagamentos. Em 2026, o alerta previa até 6,69 metros.",
+      "fontes": [
+        "imparcial2024",
+        "imirante2026"
+      ]
+    },
+    {
+      "id": "fecho",
+      "composicao": "skyline-fim",
+      "fadeOut": false,
+      "params": {
+        "cta": true
+      },
+      "texto": "O mar não invade São Luís. Ele só *volta pra casa*. Veja a maré de hoje no *Maré da Ilha*.",
+      "fontes": []
+    }
+  ],
+  "fontes": {
+    "imparcial2024": {
+      "titulo": "O Imparcial — Maré alta de 6,6 metros causa alagamentos em São Luís (set/2024)",
+      "url": "https://oimparcial.com.br/noticias/2024/09/mare-alta-de-66-metros-causa-alagamentos-em-sao-luis/",
+      "status": "Lida só no trecho que a busca devolveu; a página não abriu neste ambiente. Confirmado: maré de 6,6 m, alagamentos na cidade, causas citadas (alinhamento astronômico e ventos fortes) e quinta-feira (19). NÃO confirmado: Reviver, Av. Nina Rodrigues, Vila Gorete, Av. Bandeira Tribuzzi."
+    },
+    "imirante2026": {
+      "titulo": "Imirante — Maré de 6,69 metros ameaça a Grande Ilha nesta sexta (11) (set/2026)",
+      "url": "https://m.imirante.com/noticias/sao-luis/2026/09/11/mare-de-669-metros-ameaca-a-grande-ilha-nesta-sexta-11",
+      "status": "Lida só no trecho que a busca devolveu. Confirmado: alerta da Defesa Civil para marés de até 6,69 m (previsão) entre 11 e 13/09/2026. Não confirmei se a previsão se realizou."
+    },
+    "essemundo": {
+      "titulo": "Esse Mundo é Nosso — A incrível variação de maré no Maranhão",
+      "url": "https://www.essemundoenosso.com.br/?p=13081",
+      "status": "Só pelo resumo da busca: especialista da UFMA (Antonio Carlos Leal de Castro) fala em marés equinociais, as mais altas do ano, e na geografia do Golfão Maranhense que represa e amplifica a maré. Página não aberta."
+    },
+    "viagens": {
+      "titulo": "Viagens e Caminhos — Maranhão tem a maior variação da maré do Brasil",
+      "url": "https://www.viagensecaminhos.com/maranhao-tem-maior-variacao-da-mare-do-brasil/",
+      "status": "Fonte jornalística de turismo, só pelo resumo da busca: variação de até 8 m, em certas épocas do ano, na Baía de São Marcos. APROXIMAÇÃO: conferir na tábua de marés da Marinha antes de postar."
+    }
+  },
+  "aproximacoes": [
+    "\"Até 8 metros\" e \"maior variação do Brasil\" vêm de uma fonte jornalística de turismo; conferir na tábua de marés da Marinha (DHN).",
+    "A cena do alinhamento Sol-Terra-Lua é esquemática: distâncias e tamanhos não estão em escala.",
+    "A régua de maré da cena 2 e o mapa do Golfão da cena 4 são ilustrações, sem escala real.",
+    "Perigeu e drenagem entupida ficaram de fora do roteiro porque não consegui confirmar nas fontes acessadas."
+  ]
+}

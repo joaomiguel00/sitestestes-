@@ -1,0 +1,826 @@
+{
+ "fps": 30,
+ "total": 44.2,
+ "cenas": [
+  {
+   "id": "gancho",
+   "inicio": 0,
+   "duracao": 4.167,
+   "quadros": 125,
+   "narracaoPalavras": 9
+  },
+  {
+   "id": "variacao",
+   "inicio": 4.167,
+   "duracao": 7.767,
+   "quadros": 233,
+   "narracaoPalavras": 18
+  },
+  {
+   "id": "alinhamento",
+   "inicio": 11.933,
+   "duracao": 6.567,
+   "quadros": 197,
+   "narracaoPalavras": 15
+  },
+  {
+   "id": "golfao",
+   "inicio": 18.5,
+   "duracao": 8.167,
+   "quadros": 245,
+   "narracaoPalavras": 19
+  },
+  {
+   "id": "alagamento",
+   "inicio": 26.667,
+   "duracao": 8.967,
+   "quadros": 269,
+   "narracaoPalavras": 21
+  },
+  {
+   "id": "fecho",
+   "inicio": 35.633,
+   "duracao": 8.567,
+   "quadros": 257,
+   "narracaoPalavras": 20
+  }
+ ],
+ "palavras": [
+  {
+   "t": 0.25,
+   "d": 0.402,
+   "w": "Por",
+   "pontuacao": "Por",
+   "dest": false,
+   "cena": 0
+  },
+  {
+   "t": 0.652,
+   "d": 0.402,
+   "w": "que",
+   "pontuacao": "que",
+   "dest": false,
+   "cena": 0
+  },
+  {
+   "t": 1.054,
+   "d": 0.402,
+   "w": "a",
+   "pontuacao": "a",
+   "dest": false,
+   "cena": 0
+  },
+  {
+   "t": 1.456,
+   "d": 0.402,
+   "w": "maré",
+   "pontuacao": "maré",
+   "dest": true,
+   "cena": 0
+  },
+  {
+   "t": 1.857,
+   "d": 0.402,
+   "w": "de",
+   "pontuacao": "de",
+   "dest": false,
+   "cena": 0
+  },
+  {
+   "t": 2.259,
+   "d": 0.402,
+   "w": "São",
+   "pontuacao": "São",
+   "dest": false,
+   "cena": 0
+  },
+  {
+   "t": 2.661,
+   "d": 0.402,
+   "w": "Luís",
+   "pontuacao": "Luís",
+   "dest": false,
+   "cena": 0
+  },
+  {
+   "t": 3.063,
+   "d": 0.402,
+   "w": "é",
+   "pontuacao": "é",
+   "dest": false,
+   "cena": 0
+  },
+  {
+   "t": 3.465,
+   "d": 0.402,
+   "w": "gigante",
+   "pontuacao": "gigante?",
+   "dest": true,
+   "cena": 0
+  },
+  {
+   "t": 4.417,
+   "d": 0.401,
+   "w": "Aqui",
+   "pontuacao": "Aqui",
+   "dest": false,
+   "cena": 1
+  },
+  {
+   "t": 4.818,
+   "d": 0.401,
+   "w": "o",
+   "pontuacao": "o",
+   "dest": false,
+   "cena": 1
+  },
+  {
+   "t": 5.219,
+   "d": 0.401,
+   "w": "mar",
+   "pontuacao": "mar",
+   "dest": false,
+   "cena": 1
+  },
+  {
+   "t": 5.619,
+   "d": 0.401,
+   "w": "sobe",
+   "pontuacao": "sobe",
+   "dest": false,
+   "cena": 1
+  },
+  {
+   "t": 6.02,
+   "d": 0.401,
+   "w": "e",
+   "pontuacao": "e",
+   "dest": false,
+   "cena": 1
+  },
+  {
+   "t": 6.421,
+   "d": 0.401,
+   "w": "desce",
+   "pontuacao": "desce",
+   "dest": false,
+   "cena": 1
+  },
+  {
+   "t": 6.822,
+   "d": 0.401,
+   "w": "até",
+   "pontuacao": "até",
+   "dest": false,
+   "cena": 1
+  },
+  {
+   "t": 7.223,
+   "d": 0.802,
+   "w": "8",
+   "pontuacao": "8",
+   "dest": false,
+   "cena": 1
+  },
+  {
+   "t": 8.025,
+   "d": 0.401,
+   "w": "metros",
+   "pontuacao": "metros.",
+   "dest": false,
+   "cena": 1
+  },
+  {
+   "t": 8.426,
+   "d": 0.401,
+   "w": "É",
+   "pontuacao": "É",
+   "dest": false,
+   "cena": 1
+  },
+  {
+   "t": 8.827,
+   "d": 0.401,
+   "w": "a",
+   "pontuacao": "a",
+   "dest": false,
+   "cena": 1
+  },
+  {
+   "t": 9.228,
+   "d": 0.401,
+   "w": "maior",
+   "pontuacao": "maior",
+   "dest": false,
+   "cena": 1
+  },
+  {
+   "t": 9.629,
+   "d": 0.401,
+   "w": "variação",
+   "pontuacao": "variação",
+   "dest": false,
+   "cena": 1
+  },
+  {
+   "t": 10.03,
+   "d": 0.401,
+   "w": "de",
+   "pontuacao": "de",
+   "dest": false,
+   "cena": 1
+  },
+  {
+   "t": 10.431,
+   "d": 0.401,
+   "w": "maré",
+   "pontuacao": "maré",
+   "dest": false,
+   "cena": 1
+  },
+  {
+   "t": 10.831,
+   "d": 0.401,
+   "w": "do",
+   "pontuacao": "do",
+   "dest": false,
+   "cena": 1
+  },
+  {
+   "t": 11.232,
+   "d": 0.401,
+   "w": "Brasil",
+   "pontuacao": "Brasil.",
+   "dest": false,
+   "cena": 1
+  },
+  {
+   "t": 12.183,
+   "d": 0.401,
+   "w": "Tudo",
+   "pontuacao": "Tudo",
+   "dest": false,
+   "cena": 2
+  },
+  {
+   "t": 12.584,
+   "d": 0.401,
+   "w": "começa",
+   "pontuacao": "começa",
+   "dest": false,
+   "cena": 2
+  },
+  {
+   "t": 12.986,
+   "d": 0.401,
+   "w": "no",
+   "pontuacao": "no",
+   "dest": false,
+   "cena": 2
+  },
+  {
+   "t": 13.387,
+   "d": 0.401,
+   "w": "céu",
+   "pontuacao": "céu:",
+   "dest": false,
+   "cena": 2
+  },
+  {
+   "t": 13.788,
+   "d": 0.401,
+   "w": "quando",
+   "pontuacao": "quando",
+   "dest": false,
+   "cena": 2
+  },
+  {
+   "t": 14.189,
+   "d": 0.401,
+   "w": "Sol",
+   "pontuacao": "Sol,",
+   "dest": true,
+   "cena": 2
+  },
+  {
+   "t": 14.59,
+   "d": 0.401,
+   "w": "Terra",
+   "pontuacao": "Terra",
+   "dest": false,
+   "cena": 2
+  },
+  {
+   "t": 14.991,
+   "d": 0.401,
+   "w": "e",
+   "pontuacao": "e",
+   "dest": false,
+   "cena": 2
+  },
+  {
+   "t": 15.392,
+   "d": 0.401,
+   "w": "Lua",
+   "pontuacao": "Lua",
+   "dest": true,
+   "cena": 2
+  },
+  {
+   "t": 15.793,
+   "d": 0.401,
+   "w": "se",
+   "pontuacao": "se",
+   "dest": false,
+   "cena": 2
+  },
+  {
+   "t": 16.194,
+   "d": 0.401,
+   "w": "alinham",
+   "pontuacao": "alinham,",
+   "dest": false,
+   "cena": 2
+  },
+  {
+   "t": 16.596,
+   "d": 0.401,
+   "w": "a",
+   "pontuacao": "a",
+   "dest": false,
+   "cena": 2
+  },
+  {
+   "t": 16.997,
+   "d": 0.401,
+   "w": "maré",
+   "pontuacao": "maré",
+   "dest": false,
+   "cena": 2
+  },
+  {
+   "t": 17.398,
+   "d": 0.401,
+   "w": "sobe",
+   "pontuacao": "sobe",
+   "dest": false,
+   "cena": 2
+  },
+  {
+   "t": 17.799,
+   "d": 0.401,
+   "w": "mais",
+   "pontuacao": "mais.",
+   "dest": false,
+   "cena": 2
+  },
+  {
+   "t": 18.75,
+   "d": 0.401,
+   "w": "Perto",
+   "pontuacao": "Perto",
+   "dest": false,
+   "cena": 3
+  },
+  {
+   "t": 19.151,
+   "d": 0.401,
+   "w": "do",
+   "pontuacao": "do",
+   "dest": false,
+   "cena": 3
+  },
+  {
+   "t": 19.552,
+   "d": 0.401,
+   "w": "equinócio",
+   "pontuacao": "equinócio",
+   "dest": true,
+   "cena": 3
+  },
+  {
+   "t": 19.953,
+   "d": 0.401,
+   "w": "vêm",
+   "pontuacao": "vêm",
+   "dest": false,
+   "cena": 3
+  },
+  {
+   "t": 20.354,
+   "d": 0.401,
+   "w": "as",
+   "pontuacao": "as",
+   "dest": false,
+   "cena": 3
+  },
+  {
+   "t": 20.754,
+   "d": 0.401,
+   "w": "marés",
+   "pontuacao": "marés",
+   "dest": false,
+   "cena": 3
+  },
+  {
+   "t": 21.155,
+   "d": 0.401,
+   "w": "mais",
+   "pontuacao": "mais",
+   "dest": false,
+   "cena": 3
+  },
+  {
+   "t": 21.556,
+   "d": 0.401,
+   "w": "altas",
+   "pontuacao": "altas",
+   "dest": false,
+   "cena": 3
+  },
+  {
+   "t": 21.957,
+   "d": 0.401,
+   "w": "do",
+   "pontuacao": "do",
+   "dest": false,
+   "cena": 3
+  },
+  {
+   "t": 22.358,
+   "d": 0.401,
+   "w": "ano",
+   "pontuacao": "ano.",
+   "dest": false,
+   "cena": 3
+  },
+  {
+   "t": 22.759,
+   "d": 0.401,
+   "w": "E",
+   "pontuacao": "E",
+   "dest": false,
+   "cena": 3
+  },
+  {
+   "t": 23.16,
+   "d": 0.401,
+   "w": "o",
+   "pontuacao": "o",
+   "dest": false,
+   "cena": 3
+  },
+  {
+   "t": 23.561,
+   "d": 0.401,
+   "w": "formato",
+   "pontuacao": "formato",
+   "dest": false,
+   "cena": 3
+  },
+  {
+   "t": 23.961,
+   "d": 0.401,
+   "w": "do",
+   "pontuacao": "do",
+   "dest": false,
+   "cena": 3
+  },
+  {
+   "t": 24.362,
+   "d": 0.401,
+   "w": "Golfão",
+   "pontuacao": "Golfão",
+   "dest": true,
+   "cena": 3
+  },
+  {
+   "t": 24.763,
+   "d": 0.401,
+   "w": "Maranhense",
+   "pontuacao": "Maranhense",
+   "dest": true,
+   "cena": 3
+  },
+  {
+   "t": 25.164,
+   "d": 0.401,
+   "w": "represa",
+   "pontuacao": "represa",
+   "dest": false,
+   "cena": 3
+  },
+  {
+   "t": 25.565,
+   "d": 0.401,
+   "w": "a",
+   "pontuacao": "a",
+   "dest": false,
+   "cena": 3
+  },
+  {
+   "t": 25.966,
+   "d": 0.401,
+   "w": "água",
+   "pontuacao": "água.",
+   "dest": false,
+   "cena": 3
+  },
+  {
+   "t": 26.917,
+   "d": 0.401,
+   "w": "Em",
+   "pontuacao": "Em",
+   "dest": false,
+   "cena": 4
+  },
+  {
+   "t": 27.317,
+   "d": 0.802,
+   "w": "2024",
+   "pontuacao": "2024,",
+   "dest": false,
+   "cena": 4
+  },
+  {
+   "t": 28.119,
+   "d": 0.401,
+   "w": "a",
+   "pontuacao": "a",
+   "dest": false,
+   "cena": 4
+  },
+  {
+   "t": 28.52,
+   "d": 0.401,
+   "w": "maré",
+   "pontuacao": "maré",
+   "dest": false,
+   "cena": 4
+  },
+  {
+   "t": 28.921,
+   "d": 0.401,
+   "w": "de",
+   "pontuacao": "de",
+   "dest": false,
+   "cena": 4
+  },
+  {
+   "t": 29.321,
+   "d": 0.802,
+   "w": "6,6",
+   "pontuacao": "6,6",
+   "dest": false,
+   "cena": 4
+  },
+  {
+   "t": 30.123,
+   "d": 0.401,
+   "w": "metros",
+   "pontuacao": "metros",
+   "dest": false,
+   "cena": 4
+  },
+  {
+   "t": 30.524,
+   "d": 0.401,
+   "w": "causou",
+   "pontuacao": "causou",
+   "dest": false,
+   "cena": 4
+  },
+  {
+   "t": 30.925,
+   "d": 0.401,
+   "w": "alagamentos",
+   "pontuacao": "alagamentos.",
+   "dest": false,
+   "cena": 4
+  },
+  {
+   "t": 31.325,
+   "d": 0.401,
+   "w": "Em",
+   "pontuacao": "Em",
+   "dest": false,
+   "cena": 4
+  },
+  {
+   "t": 31.726,
+   "d": 0.802,
+   "w": "2026",
+   "pontuacao": "2026,",
+   "dest": false,
+   "cena": 4
+  },
+  {
+   "t": 32.528,
+   "d": 0.401,
+   "w": "o",
+   "pontuacao": "o",
+   "dest": false,
+   "cena": 4
+  },
+  {
+   "t": 32.929,
+   "d": 0.401,
+   "w": "alerta",
+   "pontuacao": "alerta",
+   "dest": false,
+   "cena": 4
+  },
+  {
+   "t": 33.329,
+   "d": 0.401,
+   "w": "previa",
+   "pontuacao": "previa",
+   "dest": false,
+   "cena": 4
+  },
+  {
+   "t": 33.73,
+   "d": 0.401,
+   "w": "até",
+   "pontuacao": "até",
+   "dest": false,
+   "cena": 4
+  },
+  {
+   "t": 34.131,
+   "d": 0.802,
+   "w": "6,69",
+   "pontuacao": "6,69",
+   "dest": false,
+   "cena": 4
+  },
+  {
+   "t": 34.933,
+   "d": 0.401,
+   "w": "metros",
+   "pontuacao": "metros.",
+   "dest": false,
+   "cena": 4
+  },
+  {
+   "t": 35.883,
+   "d": 0.401,
+   "w": "O",
+   "pontuacao": "O",
+   "dest": false,
+   "cena": 5
+  },
+  {
+   "t": 36.284,
+   "d": 0.401,
+   "w": "mar",
+   "pontuacao": "mar",
+   "dest": false,
+   "cena": 5
+  },
+  {
+   "t": 36.685,
+   "d": 0.401,
+   "w": "não",
+   "pontuacao": "não",
+   "dest": false,
+   "cena": 5
+  },
+  {
+   "t": 37.086,
+   "d": 0.401,
+   "w": "invade",
+   "pontuacao": "invade",
+   "dest": false,
+   "cena": 5
+  },
+  {
+   "t": 37.487,
+   "d": 0.401,
+   "w": "São",
+   "pontuacao": "São",
+   "dest": false,
+   "cena": 5
+  },
+  {
+   "t": 37.887,
+   "d": 0.401,
+   "w": "Luís",
+   "pontuacao": "Luís.",
+   "dest": false,
+   "cena": 5
+  },
+  {
+   "t": 38.288,
+   "d": 0.401,
+   "w": "Ele",
+   "pontuacao": "Ele",
+   "dest": false,
+   "cena": 5
+  },
+  {
+   "t": 38.689,
+   "d": 0.401,
+   "w": "só",
+   "pontuacao": "só",
+   "dest": false,
+   "cena": 5
+  },
+  {
+   "t": 39.09,
+   "d": 0.401,
+   "w": "volta",
+   "pontuacao": "volta",
+   "dest": true,
+   "cena": 5
+  },
+  {
+   "t": 39.491,
+   "d": 0.401,
+   "w": "pra",
+   "pontuacao": "pra",
+   "dest": false,
+   "cena": 5
+  },
+  {
+   "t": 39.892,
+   "d": 0.401,
+   "w": "casa",
+   "pontuacao": "casa.",
+   "dest": true,
+   "cena": 5
+  },
+  {
+   "t": 40.292,
+   "d": 0.401,
+   "w": "Veja",
+   "pontuacao": "Veja",
+   "dest": false,
+   "cena": 5
+  },
+  {
+   "t": 40.693,
+   "d": 0.401,
+   "w": "a",
+   "pontuacao": "a",
+   "dest": false,
+   "cena": 5
+  },
+  {
+   "t": 41.094,
+   "d": 0.401,
+   "w": "maré",
+   "pontuacao": "maré",
+   "dest": false,
+   "cena": 5
+  },
+  {
+   "t": 41.495,
+   "d": 0.401,
+   "w": "de",
+   "pontuacao": "de",
+   "dest": false,
+   "cena": 5
+  },
+  {
+   "t": 41.896,
+   "d": 0.401,
+   "w": "hoje",
+   "pontuacao": "hoje",
+   "dest": false,
+   "cena": 5
+  },
+  {
+   "t": 42.297,
+   "d": 0.401,
+   "w": "no",
+   "pontuacao": "no",
+   "dest": false,
+   "cena": 5
+  },
+  {
+   "t": 42.697,
+   "d": 0.401,
+   "w": "Maré",
+   "pontuacao": "Maré",
+   "dest": true,
+   "cena": 5
+  },
+  {
+   "t": 43.098,
+   "d": 0.401,
+   "w": "da",
+   "pontuacao": "da",
+   "dest": false,
+   "cena": 5
+  },
+  {
+   "t": 43.499,
+   "d": 0.401,
+   "w": "Ilha",
+   "pontuacao": "Ilha.",
+   "dest": true,
+   "cena": 5
+  }
+ ]
+}
